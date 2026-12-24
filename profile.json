@@ -1,0 +1,122 @@
+{
+  "version": 1,
+  "login": "thedreamty",
+  "seed": "#FF005C",
+  "seedFromAvatar": false,
+  "scheme": "fidelity",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "socials",
+    "projects",
+    "stats",
+    "wave",
+    "buttons",
+    "about",
+    "stack",
+    "streak"
+  ],
+  "hidden": [
+    "about",
+    "stack",
+    "streak"
+  ],
+  "hero": {
+    "greeting": "haiii, i'm",
+    "name": "Dreamty",
+    "subtitle": "idea -> prompt -> commit. just a vibecoder making overlays & small apps",
+    "typing": true,
+    "avatarShape": "sunny",
+    "chips": [
+      {
+        "icon": "bolt",
+        "label": "vibecoding"
+      },
+      {
+        "icon": "desktop_windows",
+        "label": "desktop apps"
+      }
+    ]
+  },
+  "about": {
+    "title": "About me",
+    "items": []
+  },
+  "stack": {
+    "title": "Tech stack",
+    "groups": []
+  },
+  "projects": {
+    "source": "pinned",
+    "repos": [
+      "snipe",
+      "pointer",
+      "periscope",
+      "reelbox"
+    ],
+    "overrides": {
+      "snipe": {
+        "icon": "target",
+        "shape": "soft"
+      },
+      "pointer": {
+        "icon": "ads_click",
+        "shape": "soft"
+      },
+      "periscope": {
+        "icon": "cast",
+        "shape": "soft"
+      },
+      "reelbox": {
+        "icon": "download",
+        "shape": "soft"
+      }
+    },
+    "empty": "No description yet.",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "GitHub activity",
+    "stars": "Stars earned",
+    "contributions": "Contributions this year",
+    "repos": "Public repos",
+    "followers": "Followers",
+    "calendar": "Last 21 days",
+    "weekdays": "SMTWTFS",
+    "languages": "Languages across my repositories",
+    "showLanguages": false
+  },
+  "streak": {
+    "title": "Streak",
+    "current": "Current streak",
+    "longest": "Longest this year",
+    "days": "days"
+  },
+  "socials": {
+    "items": [
+      {
+        "icon": "brand:discord",
+        "url": "https://discord.com/users/1184377088149553164"
+      },
+      {
+        "icon": "brand:steam",
+        "url": "https://steamcommunity.com/id/thedreamty/"
+      }
+    ],
+    "variant": "chip",
+    "fill": "tonal",
+    "card": true,
+    "shape": "soft"
+  },
+  "buttons": {
+    "items": [
+      {
+        "icon": "book_2",
+        "label": "All repositories",
+        "url": "https://github.com/thedreamty?tab=repositories",
+        "style": "filled"
+      }
+    ]
+  }
+}

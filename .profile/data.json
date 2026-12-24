@@ -1,0 +1,313 @@
+{
+ "key": "306d06dc",
+ "stars": 9,
+ "contributions": 31,
+ "repos": 5,
+ "followers": 2,
+ "languages": [
+  [
+   "Rust",
+   878643
+  ],
+  [
+   "TypeScript",
+   316579
+  ],
+  [
+   "Slint",
+   45971
+  ],
+  [
+   "Blueprint",
+   34133
+  ],
+  [
+   "CSS",
+   8960
+  ],
+  [
+   "JavaScript",
+   7682
+  ],
+  [
+   "HTML",
+   784
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 0,
+    "day": 6,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 7,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 8,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 9,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 10,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 11,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 12,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 13,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 14,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 15,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 16,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 17,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 18,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 19,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 10,
+    "day": 20,
+    "today": false
+   },
+   {
+    "c": 4,
+    "day": 21,
+    "today": false
+   },
+   {
+    "c": 5,
+    "day": 22,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 23,
+    "today": false
+   },
+   {
+    "c": 9,
+    "day": 24,
+    "today": true
+   },
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 5,
+  "longest": 5
+ },
+ "pins": [
+  {
+   "name": "snipe",
+   "url": "https://github.com/thedreamty/snipe",
+   "text": "Minimalist self-hosted meme-delivery platform for friends — real-time transparent desktop overlay over games & apps. Built with Rust, Tauri v2, and React.",
+   "fork": false,
+   "stars": 2,
+   "language": "TypeScript",
+   "topics": [
+    "axum",
+    "desktop-app",
+    "memes",
+    "minimalist",
+    "overlay",
+    "pwa",
+    "react",
+    "rust",
+    "self-hosted",
+    "sqlite"
+   ]
+  },
+  {
+   "name": "pointer",
+   "url": "https://github.com/thedreamty/pointer",
+   "text": "Lightweight desktop meme pointer overlay for Windows 10/11 built with Rust & Slint Fluent UI — click-through & intercept modes, global hotkeys, low-latency sounds, system tray, and one-click auto-updates.",
+   "fork": false,
+   "stars": 1,
+   "language": "Rust",
+   "topics": [
+    "cursor",
+    "desktop-app",
+    "fluent-ui",
+    "hotkeys",
+    "overlay",
+    "pointer",
+    "rust",
+    "slint",
+    "windows",
+    "windows-11"
+   ]
+  },
+  {
+   "name": "periscope",
+   "url": "https://github.com/thedreamty/periscope",
+   "text": "Native GNOME Android screen mirroring and control app in Rust (GTK4, Libadwaita, GStreamer, scrcpy-server v5.1)",
+   "fork": false,
+   "stars": 4,
+   "language": "Rust",
+   "topics": [
+    "android",
+    "appimage",
+    "gnome",
+    "gstreamer",
+    "gtk4",
+    "libadwaita",
+    "rust",
+    "scrcpy",
+    "wayland"
+   ]
+  },
+  {
+   "name": "reelbox",
+   "url": "https://github.com/thedreamty/reelbox",
+   "text": "Native GNOME video and audio downloader powered by yt-dlp",
+   "fork": false,
+   "stars": 2,
+   "language": "Rust",
+   "topics": [
+    "appimage",
+    "downloader",
+    "gnome",
+    "gtk4",
+    "libadwaita",
+    "linux",
+    "rust",
+    "yt-dlp"
+   ]
+  }
+ ],
+ "all": [
+  {
+   "name": "periscope",
+   "url": "https://github.com/thedreamty/periscope",
+   "text": "Native GNOME Android screen mirroring and control app in Rust (GTK4, Libadwaita, GStreamer, scrcpy-server v5.1)",
+   "fork": false,
+   "stars": 4,
+   "language": "Rust",
+   "topics": [
+    "android",
+    "appimage",
+    "gnome",
+    "gstreamer",
+    "gtk4",
+    "libadwaita",
+    "rust",
+    "scrcpy",
+    "wayland"
+   ]
+  },
+  {
+   "name": "snipe",
+   "url": "https://github.com/thedreamty/snipe",
+   "text": "Minimalist self-hosted meme-delivery platform for friends — real-time transparent desktop overlay over games & apps. Built with Rust, Tauri v2, and React.",
+   "fork": false,
+   "stars": 2,
+   "language": "TypeScript",
+   "topics": [
+    "axum",
+    "desktop-app",
+    "memes",
+    "minimalist",
+    "overlay",
+    "pwa",
+    "react",
+    "rust",
+    "self-hosted",
+    "sqlite"
+   ]
+  },
+  {
+   "name": "reelbox",
+   "url": "https://github.com/thedreamty/reelbox",
+   "text": "Native GNOME video and audio downloader powered by yt-dlp",
+   "fork": false,
+   "stars": 2,
+   "language": "Rust",
+   "topics": [
+    "appimage",
+    "downloader",
+    "gnome",
+    "gtk4",
+    "libadwaita",
+    "linux",
+    "rust",
+    "yt-dlp"
+   ]
+  },
+  {
+   "name": "pointer",
+   "url": "https://github.com/thedreamty/pointer",
+   "text": "Lightweight desktop meme pointer overlay for Windows 10/11 built with Rust & Slint Fluent UI — click-through & intercept modes, global hotkeys, low-latency sounds, system tray, and one-click auto-updates.",
+   "fork": false,
+   "stars": 1,
+   "language": "Rust",
+   "topics": [
+    "cursor",
+    "desktop-app",
+    "fluent-ui",
+    "hotkeys",
+    "overlay",
+    "pointer",
+    "rust",
+    "slint",
+    "windows",
+    "windows-11"
+   ]
+  },
+  {
+   "name": "sonora",
+   "url": "https://github.com/thedreamty/sonora",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  }
+ ]
+}
