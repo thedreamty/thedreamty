@@ -1,37 +1,37 @@
 {
- "key": "7fa1a87b",
- "stars": 9,
- "contributions": 37,
- "repos": 6,
+ "key": "a570635d",
+ "stars": 10,
+ "contributions": 46,
+ "repos": 8,
  "followers": 2,
  "languages": [
   [
    "Rust",
-   956406
-  ],
-  [
-   "TypeScript",
-   485021
+   1230222
   ],
   [
    "Kotlin",
-   55826
+   1103684
+  ],
+  [
+   "TypeScript",
+   644892
+  ],
+  [
+   "CSS",
+   53587
   ],
   [
    "Slint",
    45971
   ],
   [
+   "HTML",
+   44655
+  ],
+  [
    "Blueprint",
    34133
-  ],
-  [
-   "JavaScript",
-   13692
-  ],
-  [
-   "CSS",
-   11150
   ]
  ],
  "days": [
@@ -89,12 +89,12 @@
     "today": false
    },
    {
-    "c": 3,
+    "c": 2,
     "day": 23,
     "today": false
    },
    {
-    "c": 10,
+    "c": 11,
     "day": 24,
     "today": false
    },
@@ -111,7 +111,7 @@
   ],
   [
    {
-    "c": 0,
+    "c": 9,
     "day": 27,
     "today": true
    },
@@ -124,10 +124,26 @@
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 2,
   "longest": 5
  },
  "pins": [
+  {
+   "name": "koda",
+   "url": "https://github.com/thedreamty/koda",
+   "text": "Локальный музыкальный плеер для Android в стиле Material Design 3 (Kotlin, Jetpack Compose, Media3)",
+   "fork": false,
+   "stars": 1,
+   "language": "Kotlin",
+   "topics": [
+    "android",
+    "jetpack-compose",
+    "kotlin",
+    "material-design-3",
+    "media3",
+    "music-player"
+   ]
+  },
   {
    "name": "snipe",
    "url": "https://github.com/thedreamty/snipe",
@@ -265,6 +281,22 @@
    ]
   },
   {
+   "name": "koda",
+   "url": "https://github.com/thedreamty/koda",
+   "text": "Локальный музыкальный плеер для Android в стиле Material Design 3 (Kotlin, Jetpack Compose, Media3)",
+   "fork": false,
+   "stars": 1,
+   "language": "Kotlin",
+   "topics": [
+    "android",
+    "jetpack-compose",
+    "kotlin",
+    "material-design-3",
+    "media3",
+    "music-player"
+   ]
+  },
+  {
    "name": "pointer",
    "url": "https://github.com/thedreamty/pointer",
    "text": "Lightweight desktop meme pointer overlay for Windows 10/11 built with Rust & Slint Fluent UI — click-through & intercept modes, global hotkeys, low-latency sounds, system tray, and one-click auto-updates.",
@@ -285,13 +317,33 @@
    ]
   },
   {
-   "name": "koda",
-   "url": "https://github.com/thedreamty/koda",
+   "name": "cuebox",
+   "url": "https://github.com/thedreamty/cuebox",
    "text": "",
    "fork": false,
    "stars": 0,
    "language": null,
    "topics": []
+  },
+  {
+   "name": "tallychat",
+   "url": "https://github.com/thedreamty/tallychat",
+   "text": "Studio-grade multi-platform stream chat and OBS overlay server in Rust (Twitch, YouTube, Kick, VK Video, 7TV/BTTV/FFZ, SQLite)",
+   "fork": false,
+   "stars": 0,
+   "language": "Rust",
+   "topics": [
+    "7tv",
+    "bttv",
+    "ffz",
+    "kick",
+    "multichat",
+    "obs",
+    "obs-overlay",
+    "rust",
+    "sqlite",
+    "stream-chat"
+   ]
   },
   {
    "name": "thedreamty",

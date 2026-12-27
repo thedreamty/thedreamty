@@ -23,21 +23,12 @@
     "streak"
   ],
   "hero": {
-    "greeting": "haiii, i'm",
+    "greeting": "",
     "name": "Dreamty",
-    "subtitle": "idea -> prompt -> commit. just a vibecoder making overlays & small apps",
+    "subtitle": "idea -> prompt -> commit",
     "typing": true,
     "avatarShape": "sunny",
-    "chips": [
-      {
-        "icon": "bolt",
-        "label": "vibecoding"
-      },
-      {
-        "icon": "desktop_windows",
-        "label": "desktop apps"
-      }
-    ]
+    "chips": []
   },
   "about": {
     "title": "About me",
@@ -48,14 +39,18 @@
     "groups": []
   },
   "projects": {
-    "source": "pinned",
+    "source": "manual",
     "repos": [
+      "koda",
       "snipe",
       "pointer",
-      "periscope",
-      "reelbox"
+      "periscope"
     ],
     "overrides": {
+      "koda": {
+        "icon": "music_note",
+        "shape": "soft"
+      },
       "snipe": {
         "icon": "target",
         "shape": "soft"
@@ -66,10 +61,6 @@
       },
       "periscope": {
         "icon": "cast",
-        "shape": "soft"
-      },
-      "reelbox": {
-        "icon": "download",
         "shape": "soft"
       }
     },
