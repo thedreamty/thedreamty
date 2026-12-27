@@ -1,6 +1,6 @@
 {
- "key": "42c5f77c",
- "stars": 10,
+ "key": "72a07964",
+ "stars": 11,
  "contributions": 47,
  "repos": 8,
  "followers": 2,
@@ -281,6 +281,15 @@
    ]
   },
   {
+   "name": "cuebox",
+   "url": "https://github.com/thedreamty/cuebox",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": null,
+   "topics": []
+  },
+  {
    "name": "koda",
    "url": "https://github.com/thedreamty/koda",
    "text": "Локальный музыкальный плеер для Android в стиле Material Design 3 (Kotlin, Jetpack Compose, Media3)",
@@ -315,15 +324,6 @@
     "windows",
     "windows-11"
    ]
-  },
-  {
-   "name": "cuebox",
-   "url": "https://github.com/thedreamty/cuebox",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": null,
-   "topics": []
   },
   {
    "name": "tallychat",
