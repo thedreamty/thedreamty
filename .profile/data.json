@@ -1,9 +1,9 @@
 {
- "key": "58ad5b20",
- "stars": 11,
+ "key": "36476281",
+ "stars": 13,
  "contributions": 47,
  "repos": 8,
- "followers": 2,
+ "followers": 3,
  "languages": [
   [
    "Rust",
@@ -123,9 +123,13 @@
    {
     "c": 0,
     "day": 29,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 30,
     "today": true
    },
-   null,
    null,
    null,
    null
@@ -197,7 +201,7 @@
    "url": "https://github.com/thedreamty/periscope",
    "text": "Native GNOME Android screen mirroring and control app in Rust (GTK4, Libadwaita, GStreamer, scrcpy-server v5.1)",
    "fork": false,
-   "stars": 4,
+   "stars": 5,
    "language": "Rust",
    "topics": [
     "android",
@@ -216,7 +220,7 @@
    "url": "https://github.com/thedreamty/reelbox",
    "text": "Native GNOME video and audio downloader powered by yt-dlp",
    "fork": false,
-   "stars": 2,
+   "stars": 3,
    "language": "Rust",
    "topics": [
     "appimage",
@@ -236,7 +240,7 @@
    "url": "https://github.com/thedreamty/periscope",
    "text": "Native GNOME Android screen mirroring and control app in Rust (GTK4, Libadwaita, GStreamer, scrcpy-server v5.1)",
    "fork": false,
-   "stars": 4,
+   "stars": 5,
    "language": "Rust",
    "topics": [
     "android",
@@ -248,6 +252,24 @@
     "rust",
     "scrcpy",
     "wayland"
+   ]
+  },
+  {
+   "name": "reelbox",
+   "url": "https://github.com/thedreamty/reelbox",
+   "text": "Native GNOME video and audio downloader powered by yt-dlp",
+   "fork": false,
+   "stars": 3,
+   "language": "Rust",
+   "topics": [
+    "appimage",
+    "downloader",
+    "gnome",
+    "gtk4",
+    "libadwaita",
+    "linux",
+    "rust",
+    "yt-dlp"
    ]
   },
   {
@@ -268,24 +290,6 @@
     "rust",
     "self-hosted",
     "sqlite"
-   ]
-  },
-  {
-   "name": "reelbox",
-   "url": "https://github.com/thedreamty/reelbox",
-   "text": "Native GNOME video and audio downloader powered by yt-dlp",
-   "fork": false,
-   "stars": 2,
-   "language": "Rust",
-   "topics": [
-    "appimage",
-    "downloader",
-    "gnome",
-    "gtk4",
-    "libadwaita",
-    "linux",
-    "rust",
-    "yt-dlp"
    ]
   },
   {
